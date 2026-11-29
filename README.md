@@ -5,4 +5,4 @@ java -cp bin Server
 # Lecturer
 java -cp bin LecturerClient localhost
 # Student
-java -cp bin StudentClient localhost
+java -cp bin StudentClient localhostE.md
