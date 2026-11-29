@@ -1,0 +1,33 @@
+2026-11-29 15:27:40 [LECTURER] Lookup attempt 1 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:27:41 [LECTURER] Lookup attempt 2 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:27:42 [LECTURER] Lookup attempt 3 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:27:46 [LECTURER] Lookup attempt 1 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:27:47 [LECTURER] Lookup attempt 2 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:27:48 [LECTURER] Lookup attempt 3 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:40:27 [LECTURER] Lookup attempt 1 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:40:28 [LECTURER] Lookup attempt 2 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:40:29 [LECTURER] Lookup attempt 3 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:50:20 [LECTURER] Lookup attempt 1 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:50:21 [LECTURER] Lookup attempt 2 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:50:22 [LECTURER] Lookup attempt 3 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:53:37 [LECTURER] Lookup attempt 1 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:53:38 [LECTURER] Lookup attempt 2 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 15:53:39 [LECTURER] Lookup attempt 3 failed: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused: connect
+2026-11-29 16:51:34 [LECTURER] submitMark success req=c75344d1-0538-41f2-b297-f4da5ce19986
+2026-11-29 16:51:34 [LECTURER] getMark returned 78
+2026-11-29 16:51:34 [LECTURER] publishMarks called
