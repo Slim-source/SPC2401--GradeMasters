@@ -42,7 +42,7 @@ public class GradeServiceImpl extends UnicastRemoteObject implements GradeServic
 
     @Override
     public SerialisationMode getSerialisationMode() throws RemoteException {
-        return SerialisationMode.JAVA;
+        return SerialisationMode.BY_VALUE;
     }
 
     private String key(String sid, String unit) {
