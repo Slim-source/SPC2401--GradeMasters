@@ -1,3 +1,9 @@
+Github repository link..
+https://github.com/Slim-source/SPC2401--GradeMasters
+
+
+
+
 phase 1
 # Build
 javac -d bin src/*.java
